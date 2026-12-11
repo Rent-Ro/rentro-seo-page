@@ -8,7 +8,11 @@ export const metadata = {
   alternates: {
     canonical: "https://rentro.ae/service/water-purifier-in-uae",
   },
+   verification: {
+    google: "ayZ4dbxTZWxR3wfZs0Ft5-9ZBbKmg8_gx7YQpjFSTKs",
+  },
 };
+
 
 const faqs = [
   {

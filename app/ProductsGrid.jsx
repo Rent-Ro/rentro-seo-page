@@ -67,11 +67,6 @@ export default function ProductsGrid() {
                 <span className="text-gray-400">No Image</span>
               </div>
             )}
-            {product.productFor?.sell?.discountValue > 0 && (
-              <div className="absolute top-3 left-3 bg-red-500 text-white px-3 py-1 rounded-full text-sm font-semibold">
-                Save {product.productFor.sell.discountValue}%
-              </div>
-            )}
           </div>
 
           <div className="p-6">
@@ -85,7 +80,7 @@ export default function ProductsGrid() {
               {product.description || product.longDescription?.substring(0, 100) + "..."}
             </p>
 
-            <div className="flex items-center justify-between mb-4">
+            {/* <div className="flex items-center justify-between mb-4">
               {product.productFor?.sell ? (
                 <div className="flex items-center space-x-2">
                   <span className="text-2xl font-bold text-gray-900">
@@ -101,7 +96,7 @@ export default function ProductsGrid() {
               ) : (
                 <span className="text-gray-500">Price on request</span>
               )}
-            </div>
+            </div> */}
 
             <div className="flex items-center mb-4">
               <div
